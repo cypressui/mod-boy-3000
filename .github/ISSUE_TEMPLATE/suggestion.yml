@@ -1,0 +1,20 @@
+name: Suggestion
+description: An idea for the app, for a mod or for a new mod
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like?
+      description: Everyone can read what you send here.
+    validations:
+      required: true
+  - type: input
+    id: about
+    attributes:
+      label: Which mod?
+      description: Or "The app itself", or "Not sure"
+  - type: input
+    id: version
+    attributes:
+      label: Version of Mod-Boy 3000

@@ -13,6 +13,9 @@ The app comes without any mod. In **Get mods**, press GET on what you want.
 
 Make a copy of your saves first. The `README.txt` in the zip explains everything else, also how to remove the mods again.
 
+## Something wrong, or an idea?
+If your app has a **REPORT** button at the top, press it: it opens a form here with the details filled in or copied for you. If not, use [this page](https://github.com/cypressui/mod-boy-3000/issues/new/choose). You need a free GitHub account, and everyone can read what you send.
+
 ## Is it safe?
 - Windows will say "Unknown publisher", because the app has no paid certificate. The first download can't prove by itself that it is from us, so get it only from this page.
 - After that, the app checks a signature on everything it downloads, and uses nothing that is damaged or not from us.

@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in the app or in a mod does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If your app has a **REPORT** button at the top, use that: it fills in most of this. Everyone can read what you send here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you do just before? Does it happen every time?
+    validations:
+      required: true
+  - type: input
+    id: about
+    attributes:
+      label: Which mod?
+      description: Or "The app itself", or "Not sure"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of Mod-Boy 3000
+      description: At the top of its window
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: If you came from the app, click in here and press Ctrl+V. REPORT has copied them for you.
+      render: text
