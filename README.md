@@ -1,15 +1,17 @@
 # Mod-Boy 3000
 
-Small mods for Fallout 4 in one app: get the ones you want, switch them on and off, and change their settings.
+Small mods for Fallout 4 and Fallout: New Vegas in one app: get the ones you want, switch them on and off, and change their settings.
 
 **[Download Mod-Boy-3000.zip](https://github.com/cypressui/mod-boy-3000/releases/latest/download/Mod-Boy-3000.zip)**, unpack all of it into a folder of your own, and start `Mod-Boy 3000.exe`.
 
 The app comes without any mod. In **Get mods**, press GET on what you want.
 
+It starts with Fallout 4. Click on the game's name at the top to change to New Vegas; the app remembers your choice. Each game has its own mods, settings and save backups. Most of the mods are for Fallout 4. New Vegas has one so far: XP Boost.
+
 ## What you need
 - Windows 10 or 11 (64-bit)
-- Fallout 4 from Steam, version **1.11.240**. The app tells you if yours is different. No DLC is needed.
-- [F4SE](https://f4se.silverlock.org/) for that game version, for about half of the mods
+- For Fallout 4: the game from Steam, version **1.11.240**. The app tells you if yours is different. No DLC is needed. About half of the mods also need [F4SE](https://f4se.silverlock.org/) for that game version.
+- For New Vegas: the game for PC, started once before. No DLC and no script extender is needed.
 
 Make a copy of your saves first. The `README.txt` in the zip explains everything else, also how to remove the mods again.
 
