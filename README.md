@@ -6,12 +6,12 @@ Small mods for Fallout 4 and Fallout: New Vegas in one app: get the ones you wan
 
 The app comes without any mod. In **Get mods**, press GET on what you want.
 
-It starts with Fallout 4. Click on the game's name at the top to change to New Vegas; the app remembers your choice. Each game has its own mods, settings and save backups. Most of the mods are for Fallout 4. New Vegas has one so far: XP Boost.
+It starts with Fallout 4. Click on the game's name at the top to change to New Vegas; the app remembers your choice. Each game has its own mods, settings and save backups. Most of the mods are for Fallout 4.
 
 ## What you need
 - Windows 10 or 11 (64-bit)
 - For Fallout 4: the game from Steam, version **1.11.240**. The app tells you if yours is different. No DLC is needed. About half of the mods also need [F4SE](https://f4se.silverlock.org/) for that game version.
-- For New Vegas: the game for PC, started once before. No DLC and no script extender is needed.
+- For New Vegas: the game for PC, started once before. No DLC is needed. About half of the mods also need [xNVSE](https://github.com/xNVSE/NVSE/releases).
 
 Make a copy of your saves first. The `README.txt` in the zip explains everything else, also how to remove the mods again.
 
@@ -25,6 +25,6 @@ If your app has a **REPORT** button at the top, press it: it opens a form here w
 - Nothing from the game is in any download. Mods that change the game's own files make them on your PC, from your own copy.
 - With Mod Organizer 2 the app can't see your other mods. It is made for a normal game folder.
 
-This is a fan project. It has nothing to do with Bethesda Softworks or the makers of F4SE. Use it at your own risk.
+This is a fan project. It has nothing to do with Bethesda Softworks or the makers of F4SE and xNVSE. Use it at your own risk.
 
 The other files in a release are what the app downloads. You don't need them.
