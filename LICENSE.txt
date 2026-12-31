@@ -1,0 +1,26 @@
+MOD-BOY 3000: TERMS OF USE
+Copyright (c) 2026 cypressui. All rights reserved, except for what is allowed here.
+
+You may
+- use the app and its mods for free, on as many PCs as you like
+- make videos, streams and pictures with them, also if you earn money with that
+- share the link to https://github.com/cypressui/mod-boy-3000
+- share the presets you make with the app
+
+Please don't, unless we said yes
+- put the app, its mods or changed copies of them on other pages, or into mod packs
+- sell them, or ask money for access to them
+- pass off the app or its mods as your own
+
+What the mods make on your PC from your own copy of the game contains parts of the game. Those belong to the game's owners: don't pass them on.
+
+No warranty
+The app and the mods come as they are, without any warranty. You use them at your own risk. As far as the law allows, we are not liable
+for damage that comes from using them, such as lost saves. Make a copy of your saves first.
+
+Software from others
+The app contains software from others, such as Python and Tcl/Tk. Their own licenses apply to those parts; they are in the folder "licenses"
+that comes with the app.
+
+This is a fan project. It is not made, supported or approved by Bethesda Softworks or the makers of F4SE and xNVSE. Fallout and the names of
+the games belong to their owners.

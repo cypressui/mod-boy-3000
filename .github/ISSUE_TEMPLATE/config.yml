@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/cypressui/mod-boy-3000/security/advisories/new
+    about: Something that could harm somebody's PC, game or saves. Only you and we can read it.
