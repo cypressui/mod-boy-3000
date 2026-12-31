@@ -18,7 +18,7 @@ It starts with Fallout 4. Click on the game's name at the top to change to New V
 Make a copy of your saves first. The `README.txt` that comes with the app explains everything else, also how to remove the mods again. If you used the setup, paste `%LOCALAPPDATA%\Programs\Mod-Boy 3000\README.txt` into the address bar of Explorer to open it.
 
 ## Something wrong, or an idea?
-If your app has a **REPORT** button at the top, press it: it opens a form here with the details filled in or copied for you. If not, use [this page](https://github.com/cypressui/mod-boy-3000/issues/new/choose). You need a free GitHub account, and everyone can read what you send.
+Open **Report** in the menu of the app (a button at the top in versions before 1.19): it opens a form here with the details filled in or copied for you. If not, use [this page](https://github.com/cypressui/mod-boy-3000/issues/new/choose). You need a free GitHub account, and everyone can read what you send.
 
 ## Is it safe?
 - Windows will say "Unknown publisher", because the app has no paid certificate. The first download can't prove by itself that it is from us, so get it only from this page.
